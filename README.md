@@ -15,4 +15,4 @@ Python, Flask, SQLite, PostgreSQL, GitHub Actions and Render.
 Built with Rishi Patel and Dhan Payos over iterative Agile sprints.
 
 ## Repository status
-This repository currently documents the project; source files are not yet included.
+The `app/` directory contains the application source, templates, static assets and SQL schemas. This is a source snapshot; dependency, deployment and test files from the original export are not included.
